@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+asyncpg
+python-jose[cryptography]
+pydantic
+python-multipart
+bcrypt
+livekit-api
+python-dotenv
+tavily-python==0.7.26
+pgvector
+loguru
+docling
+easyocr
+crawl4ai
+trafilatura

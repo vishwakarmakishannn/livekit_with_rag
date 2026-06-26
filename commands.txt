@@ -1,0 +1,5 @@
+(venv) kishanvishwakarma@user-Lenovo-V15-G3-IAP-1:~/Documents/live$ livekit-server --dev
+
+(venv) kishanvishwakarma@user-Lenovo-V15-G3-IAP-1:~/Documents/live/backend$ uvicorn app.main:app --reload
+
+(venv) kishanvishwakarma@user-Lenovo-V15-G3-IAP-1:~/Documents/live/backend$ python -m app.agent start
